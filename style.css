@@ -1,0 +1,139 @@
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: "Rubik", sans-serif;
+   
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    padding: 10px 0px 10px;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+}
+
+li {
+    margin-right: 10px;
+    color: white;
+    border-bottom: 2px solid transparent;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    border: 4px solid yellow;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+li:hover {
+    border-bottom: 2px solid yellow;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+
+main {
+    display: flex;
+    width: 60%;
+}
+
+.pic {
+    width: 300px;
+}
+
+aside {
+    background-color: yellow;
+    display: flex;
+}
+
+.lar {
+    width: 350px;
+}
+
+footer {
+    height: 300px;
+}
+
+.btnpos {
+    position: fixed;
+    left: 90%;
+    bottom: 5%;
+    z-index: 999;
+    animation-name: rotazione;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+
+}
+
+@keyframes rotazione {
+    from {transform: rotate(0deg)}
+    to {transform: rotate(360deg)}
+}
+
+.bott {
+    width: 80px;
+}
+
+@media screen and (max-width: 600px) {
+     main {
+        flex-direction: column;
+        width: 100%
+     }
+
+     nav {
+        flex-direction: column;
+        align-items: start;
+        
+     }
+
+     ul {
+        flex-direction: column;
+        padding-left: 7px;
+        
+     }
+
+     li {
+        font-size: small;
+     }
+
+     .medpic {
+        height: 25px;
+        width: 25px;
+        padding-left: 7px;
+     }
+
+     .btn {
+        margin-left: 7px;
+     }
+
+     .btnpos {
+        left: 70%
+     }
+
+  
+
+
+
+
+
+
+}
+    
+
+
